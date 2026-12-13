@@ -15,7 +15,7 @@ order: 2
 ## Tips
 - A recommended wallpaper folder is `~/Pictures/Wallapers` or `~/Wallpapers`
 
-- You can download wallpapers directly from the ui, just click the button that looks like a download button in the menu. See [downloading new wallpaers](https://wiki.liixini.com/downloads/) for more information
+- You can download wallpapers directly from the ui, just click the button that looks like a download button in the menu. See [downloading new wallpapers](https://wiki.liixini.com/downloads/) for more information
 
 - Good places to get wallpapers include
   - https://wallhaven.cc/
