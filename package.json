@@ -9,7 +9,7 @@
     "pictures": "node scripts/pictures.mjs"
   },
   "devDependencies": {
-    "markdown-it": "14.1.0",
+    "markdown-it": "14.3.3",
     "markdown-it-container": "4.0.0",
     "pagefind": "1.3.0"
   }
